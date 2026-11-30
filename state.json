@@ -1,6 +1,6 @@
 {
-  "country_index": 19,
-  "query_index": 0,
+  "country_index": 27,
+  "query_index": 2,
   "page_index": 1,
   "seen_domains": [
     "goodfirms.co",
@@ -3161,7 +3161,27 @@
     "bybrockstedt.dk",
     "filmproduktion-deutschland.de",
     "boostboundaries.com",
-    "boldscandinavia.com"
+    "boldscandinavia.com",
+    "golin.com",
+    "creativeformore.com",
+    "folotop.com",
+    "mailchimp.com",
+    "clicktrust.be",
+    "yesijob.com",
+    "rsproduction.be",
+    "ferrerocareers.com",
+    "surf-jobs.com",
+    "jobsinhelsinki.com",
+    "ernestfilms.com",
+    "agencies.nz",
+    "a1digitalmarketing.co.nz",
+    "thesocialcollective.co.nz",
+    "bastionagency.com",
+    "jobbydoo.it",
+    "raindrop.agency",
+    "cen.acs.org",
+    "bonappetit.com",
+    "iomarketing.es"
   ],
   "seen_company_names": [
     "digimark.ie",
@@ -5275,11 +5295,21 @@
     "video production in denmark",
     "bybrockstedt",
     "filmproduktion deutschland",
-    "boost boundaries"
+    "boost boundaries",
+    "golin ketchum",
+    "folotop",
+    "mailchimp",
+    "clicktrust",
+    "surf jobs",
+    "ernest films",
+    "agencies.nz",
+    "bastion",
+    "raindrop agency",
+    "bon app\u00e9tit"
   ],
-  "last_run_date": "2026-11-29",
+  "last_run_date": "2026-11-30",
   "queries_today": 150,
-  "sites_today": 31,
+  "sites_today": 24,
   "errors_today": 0,
   "mx_cache": {
     "bionictalent.com": true,
@@ -7284,15 +7314,30 @@
     "filmproduktion-deutschland.com": false,
     "filmproduktion-leipzig.com": true,
     "boostboundaries.com": false,
-    "yourbrand.com": true
+    "yourbrand.com": true,
+    "folotop.com": true,
+    "clicktrust.be": true,
+    "stereoagency.com": true,
+    "kwizera.bi": true,
+    "kitesurfschoolzeeland.nl": true,
+    "surfingwombats.com": true,
+    "bukubaki.com": true,
+    "ernestfilms.com": true,
+    "redspot.co.nz": true,
+    "bastionagency.com": true,
+    "bastionbuntin.com": true,
+    "bastionagency.co.nz": true,
+    "bastionshine.co.nz": true,
+    "jobs.workablemail.com": true,
+    "newyorker.com": true
   },
   "query_stats": {
-    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 163,
-    "\"video production company\" {country} contact email": 606,
-    "social media marketing agency {country} \"contact us\"": 330,
-    "\"digital marketing agency\" {country} contact": 518,
+    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 164,
+    "\"video production company\" {country} contact email": 607,
+    "social media marketing agency {country} \"contact us\"": 333,
+    "\"digital marketing agency\" {country} contact": 521,
     "\"creative agency\" {country} \"video editor\" jobs": 140,
-    "\"branding agency\" {country} \"graphic designer\" careers": 201
+    "\"branding agency\" {country} \"graphic designer\" careers": 203
   },
   "cycle": 17,
   "fail_counts": {
@@ -7356,7 +7401,7 @@
     "brandlume.com": 1,
     "kpltechsolution.com": 1,
     "khepridigital.jp": 3,
-    "creativeformore.com": 2,
+    "creativeformore.com": 3,
     "childrensermons.com": 3,
     "tagworldwide.com": 2,
     "careercross.com": 3,
@@ -7617,7 +7662,7 @@
     "endeavorhealth.org": 1,
     "foundit.in": 1,
     "foundit.sg": 1,
-    "zeil.com": 1,
+    "zeil.com": 2,
     "filmlocal.com": 3,
     "polandspring.com": 1,
     "globant.com": 1,
@@ -7734,6 +7779,9 @@
     "seven.sa": 1,
     "domomena.com": 1,
     "about.rte.ie": 1,
-    "publicjobs.ie": 1
+    "publicjobs.ie": 1,
+    "alexanders.co.nz": 1,
+    "quizlet.com": 1,
+    "ambmanila.esteri.it": 1
   }
 }
