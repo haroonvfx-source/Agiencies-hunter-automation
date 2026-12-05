@@ -1,6 +1,6 @@
 {
-  "country_index": 26,
-  "query_index": 4,
+  "country_index": 1,
+  "query_index": 0,
   "page_index": 1,
   "seen_domains": [
     "goodfirms.co",
@@ -3273,7 +3273,16 @@
     "dailydigital.co.nz",
     "authenticdigital.nz",
     "toybox.co.nz",
-    "digihub.digital"
+    "digihub.digital",
+    "ancientandbrave.earth",
+    "pbridgeco.com",
+    "duomarketing.co.za",
+    "simonsays.co.za",
+    "axians.pt",
+    "djinni.co",
+    "hikvision.com",
+    "tminta.com",
+    "jobhound.mt"
   ],
   "seen_company_names": [
     "digimark.ie",
@@ -5454,11 +5463,18 @@
     "daily digital",
     "authentic digital",
     "toybox nz",
-    "digihub: digital marketing agency auckland nz"
+    "digihub: digital marketing agency auckland nz",
+    "pbridge",
+    "duo marketing",
+    "digital marketing agency port elizabeth",
+    "axians pt",
+    "jobs design",
+    "tminta",
+    "jobhound.mt"
   ],
-  "last_run_date": "2026-12-04",
+  "last_run_date": "2026-12-05",
   "queries_today": 150,
-  "sites_today": 34,
+  "sites_today": 12,
   "errors_today": 0,
   "mx_cache": {
     "bionictalent.com": true,
@@ -7532,17 +7548,26 @@
     "vacjobsearch.com": true,
     "dailydigital.co.nz": true,
     "toybox.co.nz": true,
-    "digihub.digital": true
+    "digihub.digital": true,
+    "pbridgeco.com": true,
+    "interactive.ai": true,
+    "personio.com": true,
+    "duomarketing.co.za": true,
+    "simonsays.co.za": true,
+    "axians.com": true,
+    "djinni.co": true,
+    "websitemad.com": true,
+    "jobhound.mt": true
   },
   "query_stats": {
-    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 172,
-    "\"video production company\" {country} contact email": 620,
+    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 174,
+    "\"video production company\" {country} contact email": 621,
     "social media marketing agency {country} \"contact us\"": 341,
-    "\"digital marketing agency\" {country} contact": 539,
-    "\"creative agency\" {country} \"video editor\" jobs": 144,
-    "\"branding agency\" {country} \"graphic designer\" careers": 209
+    "\"digital marketing agency\" {country} contact": 541,
+    "\"creative agency\" {country} \"video editor\" jobs": 145,
+    "\"branding agency\" {country} \"graphic designer\" careers": 210
   },
-  "cycle": 18,
+  "cycle": 19,
   "fail_counts": {
     "faire.com": 1,
     "mckinsey.com": 1,
@@ -7758,7 +7783,7 @@
     "dadoproduction.it": 3,
     "crewinmotion.com": 3,
     "1stcontent.co": 1,
-    "ballotra.com": 1,
+    "ballotra.com": 2,
     "salary.com": 2,
     "businessoffashion.com": 3,
     "zibdigital.com.au": 3,
@@ -7811,7 +7836,7 @@
     "news.sky.com": 1,
     "careers.heb.com": 1,
     "webify.mt": 1,
-    "maltatoday.com.mt": 1,
+    "maltatoday.com.mt": 2,
     "hyphenmedia.hk": 1,
     "surfingwave.app": 3,
     "goingup.digital": 1,
@@ -7995,6 +8020,7 @@
     "kr.kompass.com": 1,
     "vitrina.ai": 1,
     "cineuropa.org": 1,
-    "kickstarter.com": 1
+    "kickstarter.com": 1,
+    "adzuna.com": 1
   }
 }
