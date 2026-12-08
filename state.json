@@ -1,6 +1,6 @@
 {
-  "country_index": 17,
-  "query_index": 4,
+  "country_index": 26,
+  "query_index": 0,
   "page_index": 1,
   "seen_domains": [
     "goodfirms.co",
@@ -3314,7 +3314,20 @@
     "jobwork.com",
     "cpm-int.com",
     "aak.com",
-    "dmcproduction.com"
+    "dmcproduction.com",
+    "micro1.ai",
+    "webmok.in",
+    "fewstones.com",
+    "indiansilkhouseagencies.com",
+    "withanak.com",
+    "thedigitals.group",
+    "kloos.agency",
+    "enteco.at",
+    "company.finnair.com",
+    "carat.com",
+    "lifeatspotify.com",
+    "toprankdigital.co.nz",
+    "d-alchemist.com"
   ],
   "seen_company_names": [
     "digimark.ie",
@@ -5525,11 +5538,23 @@
     "dorst & lesser",
     "digital marketing recruiters",
     "international sales outsourcing & local market expertise",
-    "dmc production"
+    "dmc production",
+    "careers at micro1",
+    "no1  digital marketing & web development company rohtak & delhi",
+    "fewstones",
+    "indian silk house agencies",
+    "the digitals",
+    "kloos.at",
+    "enteco",
+    "company contacts",
+    "carat",
+    "all jobs",
+    "top rank digital ltd",
+    "digital alchemist media productions"
   ],
-  "last_run_date": "2026-12-07",
+  "last_run_date": "2026-12-08",
   "queries_today": 150,
-  "sites_today": 13,
+  "sites_today": 17,
   "errors_today": 0,
   "mx_cache": {
     "bionictalent.com": true,
@@ -7636,15 +7661,28 @@
     "fr.cpm-int.com": false,
     "cpm-int.com": true,
     "in.cpm-int.com": true,
-    "dmcproduction.com": true
+    "dmcproduction.com": true,
+    "micro1.ai": true,
+    "webmok.in": true,
+    "fewstones.com": true,
+    "indiansilkhouseagencies.com": true,
+    "o4506196830715904.ingest.us.sentry.io": false,
+    "thedigitals.group": true,
+    "kloos.at": true,
+    "enteco.at": true,
+    "finnair.com": true,
+    "carat.com": true,
+    "spotify.com": true,
+    "toprankdigital.co.nz": true,
+    "d-alchemist.com": true
   },
   "query_stats": {
-    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 176,
-    "\"video production company\" {country} contact email": 626,
-    "social media marketing agency {country} \"contact us\"": 347,
-    "\"digital marketing agency\" {country} contact": 546,
-    "\"creative agency\" {country} \"video editor\" jobs": 147,
-    "\"branding agency\" {country} \"graphic designer\" careers": 213
+    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 179,
+    "\"video production company\" {country} contact email": 629,
+    "social media marketing agency {country} \"contact us\"": 348,
+    "\"digital marketing agency\" {country} contact": 548,
+    "\"creative agency\" {country} \"video editor\" jobs": 148,
+    "\"branding agency\" {country} \"graphic designer\" careers": 215
   },
   "cycle": 19,
   "fail_counts": {
@@ -8027,7 +8065,7 @@
     "riyadh.sa.expertini.com": 1,
     "purpleclick.com": 2,
     "een.ec.europa.eu": 1,
-    "jobcrawls.com": 1,
+    "jobcrawls.com": 2,
     "bunzl.com.au": 1,
     "canon.co.nz": 1,
     "vikingcruises.com": 1,
@@ -8103,6 +8141,9 @@
     "adzuna.com": 1,
     "sa.jobrapido.com": 1,
     "api.gulftalent.com": 1,
-    "theglobeandmail.com": 1
+    "theglobeandmail.com": 1,
+    "ifs.com": 1,
+    "bbidigitalmarketing.com": 1,
+    "careers.aljazeera.net": 1
   }
 }
