@@ -1,6 +1,6 @@
 {
-  "country_index": 8,
-  "query_index": 4,
+  "country_index": 17,
+  "query_index": 0,
   "page_index": 1,
   "seen_domains": [
     "goodfirms.co",
@@ -3370,7 +3370,21 @@
     "deepoceangroup.com",
     "argo-ksa.com",
     "elevateproductions.org",
-    "jump.sa"
+    "jump.sa",
+    "careers.woodgroup.com",
+    "seven.sa",
+    "eclipseadagency.com",
+    "guruonline.com.hk",
+    "90sproduction.com",
+    "paradigm.co.jp",
+    "dmcconsultancy.com",
+    "dutchdigitalagencies.com",
+    "weworkremotely.com",
+    "undutchables.nl",
+    "asento.dk",
+    "investindk.com",
+    "ixdf.org",
+    "wearejoli.com"
   ],
   "seen_company_names": [
     "digimark.ie",
@@ -5619,11 +5633,21 @@
     "red dot films",
     "argo saudi | digital marketing agency",
     "elevate productions",
-    "jump.sa"
+    "jump.sa",
+    "eclipse advertising agency",
+    "guru online",
+    "\u7396\u96f6\u88fd\u4f5c\u6709\u9650\u516c\u53f8",
+    "paradigm",
+    "dmc consultancy",
+    "dutch digital agencies",
+    "we work remotely",
+    "undutchables",
+    "asento digital",
+    "social media agentur | internationale full service agentur joli"
   ],
-  "last_run_date": "2026-12-10",
+  "last_run_date": "2026-12-12",
   "queries_today": 150,
-  "sites_today": 26,
+  "sites_today": 20,
   "errors_today": 0,
   "mx_cache": {
     "bionictalent.com": true,
@@ -7767,15 +7791,28 @@
     "reddotfilms.net": true,
     "argo-ksa.com": true,
     "elevateproductions.org": true,
-    "jump.sa": true
+    "jump.sa": true,
+    "eclipseadagency.com": true,
+    "guruonline.com.hk": true,
+    "guruonline.com.cn": true,
+    "guruonline.com.mo": false,
+    "guruonline.com.tw": true,
+    "90sproduction.com": true,
+    "paradigm.co.jp": true,
+    "dmcconsultancy.com": true,
+    "dutchdigitalagencies.com": true,
+    "tinyboards.co": true,
+    "undutchables.nl": true,
+    "asento.dk": true,
+    "wearejoli.com": true
   },
   "query_stats": {
-    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 183,
-    "\"video production company\" {country} contact email": 639,
-    "social media marketing agency {country} \"contact us\"": 353,
-    "\"digital marketing agency\" {country} contact": 552,
+    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 187,
+    "\"video production company\" {country} contact email": 640,
+    "social media marketing agency {country} \"contact us\"": 355,
+    "\"digital marketing agency\" {country} contact": 554,
     "\"creative agency\" {country} \"video editor\" jobs": 149,
-    "\"branding agency\" {country} \"graphic designer\" careers": 217
+    "\"branding agency\" {country} \"graphic designer\" careers": 218
   },
   "cycle": 20,
   "fail_counts": {
@@ -8130,7 +8167,7 @@
     "eservices.qfc.qa": 1,
     "nicolealexphotography.com": 1,
     "hitachienergy.com": 1,
-    "careers.woodgroup.com": 2,
+    "careers.woodgroup.com": 3,
     "pencil.sa": 1,
     "pfs.com.sa": 1,
     "kuwaitlocal.com": 1,
@@ -8175,7 +8212,7 @@
     "terumo.com": 2,
     "jal.co.jp": 1,
     "unilever.co.uk": 1,
-    "de.jooble.org": 1,
+    "de.jooble.org": 2,
     "merriam-webster.com": 1,
     "creativefabrica.com": 1,
     "creativemarket.com": 1,
@@ -8214,9 +8251,9 @@
     "switchroles.com": 1,
     "qarera.com": 1,
     "onlymarketingjobs.com": 2,
-    "seven.sa": 2,
+    "seven.sa": 3,
     "domomena.com": 1,
-    "about.rte.ie": 1,
+    "about.rte.ie": 2,
     "publicjobs.ie": 1,
     "alexanders.co.nz": 1,
     "quizlet.com": 3,
@@ -8242,6 +8279,10 @@
     "awwwards.com": 1,
     "metaintro.com": 1,
     "simplyhired.co.in": 1,
-    "blucactus.ca": 1
+    "blucactus.ca": 1,
+    "brightseen.com": 1,
+    "designwest.ie": 1,
+    "loftlab.ie": 1,
+    "triggergrowth.com": 1
   }
 }
