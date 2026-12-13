@@ -1,6 +1,6 @@
 {
-  "country_index": 17,
-  "query_index": 0,
+  "country_index": 25,
+  "query_index": 2,
   "page_index": 1,
   "seen_domains": [
     "goodfirms.co",
@@ -3384,7 +3384,17 @@
     "asento.dk",
     "investindk.com",
     "ixdf.org",
-    "wearejoli.com"
+    "wearejoli.com",
+    "iciba.com",
+    "baike.baidu.com",
+    "koolearn.com",
+    "corp.dict.cn",
+    "dict.eudic.net",
+    "neilpatel.com",
+    "duo.studio",
+    "brrranding.com",
+    "ebaconline.com.br",
+    "ejje.weblio.jp"
   ],
   "seen_company_names": [
     "digimark.ie",
@@ -5643,11 +5653,18 @@
     "we work remotely",
     "undutchables",
     "asento digital",
-    "social media agentur | internationale full service agentur joli"
+    "social media agentur | internationale full service agentur joli",
+    "digital\u662f\u4ec0\u4e48\u610f\u601d_digital\u600e\u4e48\u8bfb_digital\u7ffb\u8bd1_\u7528\u6cd5_\u53d1\u97f3_\u8bcd\u7ec4_\u540c\u53cd\u4e49\u8bcd_\u6570\u5b57\u7684-\u65b0\u4e1c\u65b9\u5728\u7ebf\u82f1\u8bed\u8bcd\u5178",
+    "digital\u662f\u4ec0\u4e48\u610f\u601d_digital\u5728\u7ebf\u7ffb\u8bd1_\u82f1\u8bed_\u8bfb\u97f3_\u7528\u6cd5_\u4f8b\u53e5_\u6d77\u8bcd\u8bcd\u5178",
+    "\u6b27\u8def\u8bcd\u5178|\u82f1\u6c49-\u6c49\u82f1\u8bcd\u5178 digital\u662f\u4ec0\u4e48\u610f\u601d_digital\u7684\u4e2d\u6587\u89e3\u91ca\u548c\u53d1\u97f3_digital\u7684\u7ffb\u8bd1_digital\u600e\u4e48\u8bfb",
+    "neil patel",
+    "brrranding",
+    "ebac",
+    "\u82f1\u8a9e\u300csocial\u300d\u306e\u610f\u5473\u30fb\u8aad\u307f\u65b9\u30fb\u8868\u73fe"
   ],
-  "last_run_date": "2026-12-12",
+  "last_run_date": "2026-12-13",
   "queries_today": 150,
-  "sites_today": 20,
+  "sites_today": 15,
   "errors_today": 0,
   "mx_cache": {
     "bionictalent.com": true,
@@ -7804,15 +7821,21 @@
     "tinyboards.co": true,
     "undutchables.nl": true,
     "asento.dk": true,
-    "wearejoli.com": true
+    "wearejoli.com": true,
+    "xdf.cn": true,
+    "npbrasil.com": true,
+    "npdigital.com": true,
+    "brrranding.com": true,
+    "ebaconline.com.br": true,
+    "sentry.constr.dev": false
   },
   "query_stats": {
     "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 187,
     "\"video production company\" {country} contact email": 640,
-    "social media marketing agency {country} \"contact us\"": 355,
-    "\"digital marketing agency\" {country} contact": 554,
+    "social media marketing agency {country} \"contact us\"": 356,
+    "\"digital marketing agency\" {country} contact": 557,
     "\"creative agency\" {country} \"video editor\" jobs": 149,
-    "\"branding agency\" {country} \"graphic designer\" careers": 218
+    "\"branding agency\" {country} \"graphic designer\" careers": 221
   },
   "cycle": 20,
   "fail_counts": {
@@ -8213,15 +8236,15 @@
     "jal.co.jp": 1,
     "unilever.co.uk": 1,
     "de.jooble.org": 2,
-    "merriam-webster.com": 1,
-    "creativefabrica.com": 1,
+    "merriam-webster.com": 2,
+    "creativefabrica.com": 2,
     "creativemarket.com": 1,
     "wordplays.com": 1,
     "danword.com": 1,
     "the-crossword-solver.org": 1,
     "wordhelp.com": 1,
     "siteground.com": 1,
-    "ssa.gov": 1,
+    "ssa.gov": 2,
     "thefreedictionary.com": 1,
     "britannica.com": 2,
     "computerhope.com": 1,
@@ -8283,6 +8306,8 @@
     "brightseen.com": 1,
     "designwest.ie": 1,
     "loftlab.ie": 1,
-    "triggergrowth.com": 1
+    "triggergrowth.com": 1,
+    "collinsdictionary.com": 1,
+    "learnwithkak.com": 1
   }
 }
