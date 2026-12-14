@@ -1,6 +1,6 @@
 {
-  "country_index": 25,
-  "query_index": 2,
+  "country_index": 33,
+  "query_index": 4,
   "page_index": 1,
   "seen_domains": [
     "goodfirms.co",
@@ -3394,7 +3394,27 @@
     "duo.studio",
     "brrranding.com",
     "ebaconline.com.br",
-    "ejje.weblio.jp"
+    "ejje.weblio.jp",
+    "online.immigration.govt.nz",
+    "online.nzta.govt.nz",
+    "hays.net.nz",
+    "qarera.com",
+    "catface.com",
+    "frankproductions.co.nz",
+    "workmundi.com",
+    "socialgood.co.nz",
+    "letsmarketing.com",
+    "mindedfactory.com",
+    "mannequinfilms.co.za",
+    "motionstory.co.za",
+    "starrydeas.com",
+    "alvacreativecollab.pt",
+    "webtalk.pl",
+    "digitalk.pl",
+    "rudnik.agency",
+    "hello.weareflo.com",
+    "caferemote.com",
+    "mansory.com"
   ],
   "seen_company_names": [
     "digimark.ie",
@@ -5660,11 +5680,23 @@
     "neil patel",
     "brrranding",
     "ebac",
-    "\u82f1\u8a9e\u300csocial\u300d\u306e\u610f\u5473\u30fb\u8aad\u307f\u65b9\u30fb\u8868\u73fe"
+    "\u82f1\u8a9e\u300csocial\u300d\u306e\u610f\u5473\u30fb\u8aad\u307f\u65b9\u30fb\u8868\u73fe",
+    "hays newzealand",
+    "catface",
+    "social good",
+    "let's marketing",
+    "minded factory",
+    "mannequin",
+    "motion story",
+    "alva creative collab",
+    "webtalk",
+    "skuteczna sprzeda\u017c i marketing dla b2b i e-commerce | digital marketing | doradztwo |",
+    "digital marketing agency warsaw \u2014 meta & google ads",
+    "flo bx: we are hiring!"
   ],
-  "last_run_date": "2026-12-13",
+  "last_run_date": "2026-12-14",
   "queries_today": 150,
-  "sites_today": 15,
+  "sites_today": 22,
   "errors_today": 0,
   "mx_cache": {
     "bionictalent.com": true,
@@ -7827,14 +7859,24 @@
     "npdigital.com": true,
     "brrranding.com": true,
     "ebaconline.com.br": true,
-    "sentry.constr.dev": false
+    "sentry.constr.dev": false,
+    "aphmeow.com": true,
+    "socialgood.co.nz": true,
+    "letsmarketing.com": true,
+    "mindedfactory.com": true,
+    "mqfilm.co.za": true,
+    "motionstory.co.za": true,
+    "alvacreativecollab.pt": true,
+    "webtalk.pl": true,
+    "digitalk.pl": true,
+    "weareflo.com": true
   },
   "query_stats": {
-    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 187,
-    "\"video production company\" {country} contact email": 640,
-    "social media marketing agency {country} \"contact us\"": 356,
-    "\"digital marketing agency\" {country} contact": 557,
-    "\"creative agency\" {country} \"video editor\" jobs": 149,
+    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 188,
+    "\"video production company\" {country} contact email": 644,
+    "social media marketing agency {country} \"contact us\"": 358,
+    "\"digital marketing agency\" {country} contact": 560,
+    "\"creative agency\" {country} \"video editor\" jobs": 151,
     "\"branding agency\" {country} \"graphic designer\" careers": 221
   },
   "cycle": 20,
@@ -8308,6 +8350,8 @@
     "loftlab.ie": 1,
     "triggergrowth.com": 1,
     "collinsdictionary.com": 1,
-    "learnwithkak.com": 1
+    "learnwithkak.com": 1,
+    "brainpr.com.au": 1,
+    "za.expertini.com": 1
   }
 }
