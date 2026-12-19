@@ -1,6 +1,6 @@
 {
-  "country_index": 33,
-  "query_index": 0,
+  "country_index": 7,
+  "query_index": 2,
   "page_index": 1,
   "seen_domains": [
     "goodfirms.co",
@@ -5846,9 +5846,9 @@
     "flight digital",
     "laus st\u00f6rf"
   ],
-  "last_run_date": "2026-12-18",
+  "last_run_date": "2026-12-19",
   "queries_today": 150,
-  "sites_today": 24,
+  "sites_today": 0,
   "errors_today": 0,
   "mx_cache": {
     "bionictalent.com": true,
@@ -8102,7 +8102,7 @@
     "\"creative agency\" {country} \"video editor\" jobs": 155,
     "\"branding agency\" {country} \"graphic designer\" careers": 230
   },
-  "cycle": 21,
+  "cycle": 22,
   "fail_counts": {
     "faire.com": 1,
     "mckinsey.com": 1,
