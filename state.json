@@ -1,6 +1,6 @@
 {
-  "country_index": 15,
-  "query_index": 4,
+  "country_index": 24,
+  "query_index": 0,
   "page_index": 1,
   "seen_domains": [
     "goodfirms.co",
@@ -3525,7 +3525,20 @@
     "gracieagency.com",
     "ojidigital.com",
     "designwest.ie",
-    "adwise.nl"
+    "adwise.nl",
+    "remotavia.com",
+    "wallpaper.com",
+    "brusselsjobs.com",
+    "chapoo.be",
+    "repertura.com",
+    "workinaustria.com",
+    "amag-al4u.com",
+    "jobcrawls.com",
+    "scalifyapp.com",
+    "melime.fi",
+    "catchingclicks.com",
+    "d3corp.com",
+    "kr.kompass.com"
   ],
   "seen_company_names": [
     "digimark.ie",
@@ -5887,11 +5900,17 @@
     "gulf dev jobs",
     "gracie agency tokyo",
     "make your global campaign work in japan.",
-    "adwise \u2013 your digital brain"
+    "adwise \u2013 your digital brain",
+    "wallpaper*",
+    "sales and marketing jobs in brussels and belgium",
+    "chapoo",
+    "aba-workinaustria",
+    "scalify - a digital marketing company",
+    "d3"
   ],
-  "last_run_date": "2026-12-20",
+  "last_run_date": "2026-12-21",
   "queries_today": 150,
-  "sites_today": 31,
+  "sites_today": 20,
   "errors_today": 0,
   "mx_cache": {
     "bionictalent.com": true,
@@ -8158,15 +8177,19 @@
     "gracieagency.com": true,
     "ojidigital.com": true,
     "adwise.nl": true,
-    "wisepeople.nl": true
+    "wisepeople.nl": true,
+    "wallpaper.com": true,
+    "chapoo.be": true,
+    "aba.gv.at": true,
+    "d3corp.com": true
   },
   "query_stats": {
-    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 203,
-    "\"video production company\" {country} contact email": 659,
-    "social media marketing agency {country} \"contact us\"": 369,
+    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 205,
+    "\"video production company\" {country} contact email": 660,
+    "social media marketing agency {country} \"contact us\"": 370,
     "\"digital marketing agency\" {country} contact": 583,
-    "\"creative agency\" {country} \"video editor\" jobs": 157,
-    "\"branding agency\" {country} \"graphic designer\" careers": 235
+    "\"creative agency\" {country} \"video editor\" jobs": 158,
+    "\"branding agency\" {country} \"graphic designer\" careers": 236
   },
   "cycle": 22,
   "fail_counts": {
@@ -8184,7 +8207,7 @@
     "britishcouncil.org": 1,
     "gov.il": 1,
     "apextraderfunding.com": 3,
-    "adidas.at": 1,
+    "adidas.at": 2,
     "ark-invest.com": 3,
     "glassdoor.at": 3,
     "sisudigital.fi": 3,
@@ -8549,7 +8572,7 @@
     "riyadh.sa.expertini.com": 1,
     "purpleclick.com": 2,
     "een.ec.europa.eu": 1,
-    "jobcrawls.com": 2,
+    "jobcrawls.com": 3,
     "bunzl.com.au": 1,
     "canon.co.nz": 1,
     "vikingcruises.com": 1,
@@ -8618,7 +8641,7 @@
     "careers.ekkanoo.com": 1,
     "priyalifescience.com": 1,
     "starnow.com": 1,
-    "kr.kompass.com": 2,
+    "kr.kompass.com": 3,
     "vitrina.ai": 1,
     "cineuropa.org": 1,
     "kickstarter.com": 2,
@@ -8650,7 +8673,7 @@
     "msc.com": 1,
     "silverdoor.com": 1,
     "theheinekencompany.com": 1,
-    "en.blucactus.kr": 1,
+    "en.blucactus.kr": 2,
     "careers.publicisgroupe.com": 1,
     "it.expertini.com": 1,
     "parklab.eu": 1,
@@ -8659,6 +8682,11 @@
     "corporate.norwegian.com": 1,
     "itv.com": 1,
     "digitaleers.com": 1,
-    "nlnest.com": 1
+    "nlnest.com": 1,
+    "cleverly.sg": 1,
+    "belgiumdigitalagency.be": 1,
+    "grafischejobs.be": 1,
+    "gridreferencefinder.com": 1,
+    "delfortgroup.com": 1
   }
 }
