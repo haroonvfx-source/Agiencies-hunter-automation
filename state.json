@@ -1,6 +1,6 @@
 {
-  "country_index": 24,
-  "query_index": 0,
+  "country_index": 32,
+  "query_index": 2,
   "page_index": 1,
   "seen_domains": [
     "goodfirms.co",
@@ -3538,7 +3538,19 @@
     "melime.fi",
     "catchingclicks.com",
     "d3corp.com",
-    "kr.kompass.com"
+    "kr.kompass.com",
+    "tiltdigital.co.nz",
+    "bradfordallen.com",
+    "barcinno.com",
+    "atoz.amazon",
+    "universalmusic.com",
+    "redburton.com",
+    "finddesignagency.com",
+    "digitalfox.co.za",
+    "careerhound.io",
+    "35silvervisuals.com",
+    "abljobs.com",
+    "wearedistributed.org"
   ],
   "seen_company_names": [
     "digimark.ie",
@@ -5906,11 +5918,16 @@
     "chapoo",
     "aba-workinaustria",
     "scalify - a digital marketing company",
-    "d3"
+    "d3",
+    "bradford allen",
+    "red burton | productions",
+    "digital fox",
+    "35 silver visuals",
+    "abl global jobs portal"
   ],
-  "last_run_date": "2026-12-21",
+  "last_run_date": "2026-12-22",
   "queries_today": 150,
-  "sites_today": 20,
+  "sites_today": 16,
   "errors_today": 0,
   "mx_cache": {
     "bionictalent.com": true,
@@ -8181,15 +8198,19 @@
     "wallpaper.com": true,
     "chapoo.be": true,
     "aba.gv.at": true,
-    "d3corp.com": true
+    "d3corp.com": true,
+    "redburton.com": true,
+    "digitalfox.co.za": true,
+    "35silvervisuals.com": true,
+    "abldigitech.com": true
   },
   "query_stats": {
-    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 205,
-    "\"video production company\" {country} contact email": 660,
+    "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 206,
+    "\"video production company\" {country} contact email": 662,
     "social media marketing agency {country} \"contact us\"": 370,
-    "\"digital marketing agency\" {country} contact": 583,
+    "\"digital marketing agency\" {country} contact": 584,
     "\"creative agency\" {country} \"video editor\" jobs": 158,
-    "\"branding agency\" {country} \"graphic designer\" careers": 236
+    "\"branding agency\" {country} \"graphic designer\" careers": 237
   },
   "cycle": 22,
   "fail_counts": {
@@ -8653,7 +8674,7 @@
     "bbidigitalmarketing.com": 1,
     "careers.aljazeera.net": 1,
     "aquest.it": 1,
-    "awwwards.com": 1,
+    "awwwards.com": 2,
     "metaintro.com": 1,
     "simplyhired.co.in": 1,
     "blucactus.ca": 2,
@@ -8676,9 +8697,9 @@
     "en.blucactus.kr": 2,
     "careers.publicisgroupe.com": 1,
     "it.expertini.com": 1,
-    "parklab.eu": 1,
+    "parklab.eu": 2,
     "autotrader.co.za": 1,
-    "thefastlaneforum.com": 1,
+    "thefastlaneforum.com": 2,
     "corporate.norwegian.com": 1,
     "itv.com": 1,
     "digitaleers.com": 1,
@@ -8687,6 +8708,7 @@
     "belgiumdigitalagency.be": 1,
     "grafischejobs.be": 1,
     "gridreferencefinder.com": 1,
-    "delfortgroup.com": 1
+    "delfortgroup.com": 1,
+    "jobs.higlobe.com": 1
   }
 }
