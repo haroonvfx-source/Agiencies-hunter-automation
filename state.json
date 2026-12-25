@@ -1,6 +1,6 @@
 {
-  "country_index": 15,
-  "query_index": 0,
+  "country_index": 23,
+  "query_index": 2,
   "page_index": 1,
   "seen_domains": [
     "goodfirms.co",
@@ -3595,7 +3595,21 @@
     "asia.creative.com",
     "merch.espn.com",
     "company.wattpad.com",
-    "careers.webtoon.com"
+    "careers.webtoon.com",
+    "hafnia.com",
+    "everllence.com",
+    "danishcrown.com",
+    "microsoft.com",
+    "scandictech.dk",
+    "360agencyberlin.com",
+    "ce.se",
+    "randstad.se",
+    "activamedia.com.sg",
+    "pocoproductions.com.sg",
+    "videocheese.com",
+    "kayamedia.sg",
+    "envis8ge.com",
+    "mountainmaster.at"
   ],
   "seen_company_names": [
     "digimark.ie",
@@ -5995,11 +6009,24 @@
     "what does digital mean?",
     "creative recreation",
     "wattpad",
-    "jobs"
+    "jobs",
+    "hafnia",
+    "copenhagen company",
+    "our locations",
+    "scandictech denmark",
+    "360 agency berlin",
+    "ce sweden",
+    "graphic designer jobs & vacancies",
+    "activa media pte ltd",
+    "poco productions",
+    "videocheese | creative video production houses in singapore and asia",
+    "kaya media",
+    "envis8ge",
+    "video production vienna, austria"
   ],
-  "last_run_date": "2026-12-24",
+  "last_run_date": "2026-12-25",
   "queries_today": 150,
-  "sites_today": 17,
+  "sites_today": 18,
   "errors_today": 0,
   "mx_cache": {
     "bionictalent.com": true,
@@ -8297,15 +8324,29 @@
     "sunsetmediame.com": true,
     "theagencyqa.com": true,
     "inbox.com": true,
-    "creativerec.com": true
+    "creativerec.com": true,
+    "hafnia.com": true,
+    "hafniabw.com": true,
+    "everllence.com": true,
+    "danishcrown.com": true,
+    "scandictech.dk": true,
+    "360agencies.com": true,
+    "tarzan.com": false,
+    "ce.se": true,
+    "randstad.se": true,
+    "activamedia.com.sg": true,
+    "videocheese.com": true,
+    "kayamedia.sg": true,
+    "envis8ge.com": true,
+    "mountainmaster.at": true
   },
   "query_stats": {
     "\"digital marketing agency\" {country} \"hiring\" (\"video editor\" OR \"graphic designer\")": 209,
-    "\"video production company\" {country} contact email": 669,
-    "social media marketing agency {country} \"contact us\"": 376,
-    "\"digital marketing agency\" {country} contact": 592,
+    "\"video production company\" {country} contact email": 674,
+    "social media marketing agency {country} \"contact us\"": 380,
+    "\"digital marketing agency\" {country} contact": 595,
     "\"creative agency\" {country} \"video editor\" jobs": 160,
-    "\"branding agency\" {country} \"graphic designer\" careers": 238
+    "\"branding agency\" {country} \"graphic designer\" careers": 239
   },
   "cycle": 23,
   "fail_counts": {
@@ -8799,7 +8840,7 @@
     "itv.com": 1,
     "digitaleers.com": 1,
     "nlnest.com": 1,
-    "cleverly.sg": 1,
+    "cleverly.sg": 2,
     "belgiumdigitalagency.be": 1,
     "grafischejobs.be": 1,
     "gridreferencefinder.com": 1,
@@ -8809,6 +8850,9 @@
     "simplyhired.com.au": 1,
     "creativevideoproduction.co.uk": 1,
     "espn.com": 1,
-    "africa.espn.com": 1
+    "africa.espn.com": 1,
+    "help.edreams.com": 1,
+    "trend-impulse.com": 1,
+    "enterpriseleague.com": 1
   }
 }
